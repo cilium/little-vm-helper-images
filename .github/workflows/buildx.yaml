@@ -389,7 +389,7 @@ jobs:
 
       - name: Install dependencies
         run: |
-           deps="expect cpu-checker qemu-system-x86 qemu-system-aarch64"
+           deps="expect cpu-checker qemu-system-x86 qemu-system-arm"
            n=0
            until [ "$n" -ge 5 ]; do
              success=1
