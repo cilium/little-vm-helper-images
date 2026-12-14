@@ -51,7 +51,7 @@ jobs:
       deployment: false
     steps:
       - name: Cleanup Disk space in runner
-        uses: cilium/cilium/.github/actions/disk-cleanup@cbd1ad5a639dc32336d1866e7443fa46cbbec68c # main
+        uses: cilium/cilium/.github/actions/disk-cleanup@a726e010a8be5095e0dbfa0832167461dad10a73 # main
 
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
